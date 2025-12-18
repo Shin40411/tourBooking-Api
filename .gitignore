@@ -1,0 +1,46 @@
+### Maven / Gradle ###
+/target/
+build/
+bin/
+*.class
+
+### Runtime files ###
+/uploads/
+*.log
+
+### Package ###
+*.jar
+*.war
+
+### Application config ###
+application-local.*
+application-dev.*
+application-prod.*
+.env
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+*.iws
+*.ipr
+
+### Eclipse / STS ###
+.settings/
+.classpath
+.project
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### OS ###
+.DS_Store
+Thumbs.db
